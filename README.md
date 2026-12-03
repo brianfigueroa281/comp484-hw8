@@ -1,11 +1,11 @@
-# COMP 484 – HW8 Resume Site (Part 3)
+# COMP 484 – HW8 Resume Site
 
 Brian Figueroa
 
-**Live site (GitHub Pages):** https://brianfigueroa281.github.io/comp484-hw8/
+**GitHub Pages link:** https://brianfigueroa281.github.io/comp484-hw8/
 
-HW8 builds on the HW6/HW7 resume site:
+HW8 builds on the HW7 resume site. It adds:
 
-- **Navigation menu** made of plain links (no list). It links to each section, stays fixed at the top while scrolling, and includes a button to download the PDF resume.
-- **Font Awesome icons** on the footer contact links.
-- **Background image** on the Education section with an RGBA (alpha transparency) gradient overlay.
+- A fixed navigation menu made of links (no list) that jumps to each section, plus a link to download a PDF version of the resume
+- Font Awesome 7.3.1 (latest version) icons on the contact info in the footer
+- A background image on the Education section, using the CSS `background` property with an RGBA (alpha transparency) gradient
