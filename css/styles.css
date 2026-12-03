@@ -20,7 +20,6 @@ html {
 body {
     /* Link test from HW6 step 3b: background: lightblue; */
     margin: 0;                     /* HW7 3d: removes the white border around the page */
-    padding-top: 56px;             /* HW8 1c: keeps content from hiding under the fixed nav */
     font-family: 'Inter', Arial, sans-serif;
     font-weight: 400;
     font-size: 16px;
@@ -91,12 +90,10 @@ a {
 /* Navigation
 ------------------------------------*/
 
-/* HW8 1a, 1c: menu made of links (no list), fixed to the top while scrolling */
+/* HW8 1a, 1c: menu made of links (no list) that stays at the top while scrolling */
 .main-nav {
-    position: fixed;
+    position: sticky;              /* sticks to the top and never covers content, even if the menu wraps */
     top: 0;
-    left: 0;
-    width: 100%;
     z-index: 10;
     background-color: #FFFFFF;
     text-align: center;
